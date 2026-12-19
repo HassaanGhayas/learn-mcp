@@ -26,3 +26,7 @@
 - What I learned: I learnt that Model context protocol (MCP) is a standard way for an AI App to access data and tools. AI workers must be deployed on cloud in order to make them accessible to AI apps over the internet.
 - What was hard and how I got past it: Understanding technical terms and jargons was the difficult part for me. I overcame it by expanding my technical vocabulary.
 - What I will learn next on my own: I will try learn some commands that cf cli uses so that I can understand what AI is doing by running a certain command.
+
+## Practice
+
+1 B, 2 D, 3 A, 4 C, 5 A, 6 C, 7 B, 8 D, 9 B, 10 C, 11 D, 12 C, 13 A, 14 A, 15 D
